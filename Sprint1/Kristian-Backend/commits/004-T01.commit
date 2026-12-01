@@ -1,0 +1,6 @@
+﻿# Commit 4 of T01
+# Branch: feature/backend-all
+# Date: 2026-10-06T11:00:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+build: initial dotnet build passes

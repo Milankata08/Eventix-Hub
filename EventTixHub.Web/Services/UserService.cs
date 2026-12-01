@@ -1,5 +1,5 @@
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
+using EventTixHub.Web.Repositories;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 

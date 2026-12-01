@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Tests.Integration;
@@ -68,3 +68,4 @@ public class ReportServiceTests : IDisposable
         Assert.Equal((19, 1, 25.0), (hour.Hour, hour.Showtimes, hour.AveragePercent));
     }
 }
+

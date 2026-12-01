@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using MockQueryable;
 using Moq;
@@ -75,7 +75,7 @@ public class ReviewServiceTests
 
         await Assert.ThrowsAsync<BookingException>(() => Service().DeleteAsync(7, userId: 2, isAdmin: false));
 
-        _reviewRepo.Verify(r => r.Remove(It.IsAny<Review>()), Times.Never);
+        _reviewRepo.Verify(r => r.RemoveAsync(It.IsAny<Review>()), Times.Never);
     }
 
     [Fact]
@@ -86,6 +86,7 @@ public class ReviewServiceTests
 
         await Service().DeleteAsync(7, userId: 2, isAdmin: true);
 
-        _reviewRepo.Verify(r => r.Remove(review), Times.Once);
+        _reviewRepo.Verify(r => r.RemoveAsync(review), Times.Once);
     }
 }
+

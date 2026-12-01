@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using MockQueryable;
 using Microsoft.EntityFrameworkCore;
@@ -80,7 +80,7 @@ public class EventServiceTests : IDisposable
 
         await Assert.ThrowsAsync<BookingException>(() => Service().DeleteShowtimeAsync(1));
 
-        _showtimeRepo.Verify(r => r.Remove(It.IsAny<Showtime>()), Times.Never);
+        _showtimeRepo.Verify(r => r.RemoveAsync(It.IsAny<Showtime>()), Times.Never);
     }
 
     [Fact]
@@ -95,3 +95,4 @@ public class EventServiceTests : IDisposable
         Assert.Empty(_web.Files());
     }
 }
+

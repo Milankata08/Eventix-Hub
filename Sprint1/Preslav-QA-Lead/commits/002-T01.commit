@@ -1,0 +1,6 @@
+﻿# Commit 2 of T01
+# Branch: feature/qa-lead-all
+# Date: 2026-10-05T11:30:00
+# Author: Preslav <presmat2008@gmail.com>
+
+chore: configure branch protection on main

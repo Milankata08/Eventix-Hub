@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Tests.Integration;
@@ -27,15 +27,15 @@ public class RepositoryTests : IDisposable
         var loaded = await Repo().GetByIdAsync(venue.Id);
         Assert.Equal("Зала 1", loaded!.Name);
 
-        var updateRepo = Repo();
+var updateRepo = Repo();
         var toUpdate = (await updateRepo.GetByIdAsync(venue.Id))!;
         toUpdate.Name = "Зала 2";
-        updateRepo.Update(toUpdate);
+        await updateRepo.UpdateAsync(toUpdate);
         await updateRepo.SaveChangesAsync();
         Assert.Equal("Зала 2", (await Repo().GetByIdAsync(venue.Id))!.Name);
 
         var removeRepo = Repo();
-        removeRepo.Remove((await removeRepo.GetByIdAsync(venue.Id))!);
+        await removeRepo.RemoveAsync((await removeRepo.GetByIdAsync(venue.Id))!);
         await removeRepo.SaveChangesAsync();
         Assert.Null(await Repo().GetByIdAsync(venue.Id));
     }
@@ -56,3 +56,4 @@ public class RepositoryTests : IDisposable
         Assert.Equal(3, page.TotalPages);
     }
 }
+

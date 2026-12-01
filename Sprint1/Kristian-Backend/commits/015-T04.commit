@@ -1,0 +1,6 @@
+﻿# Commit 15 of T04
+# Branch: feature/backend-all
+# Date: 2026-10-14T09:00:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+feat: add BookingRules constants and TicketPrice calculation

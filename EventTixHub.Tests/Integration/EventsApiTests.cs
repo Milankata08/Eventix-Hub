@@ -1,7 +1,7 @@
 using EventTixHub.Tests.TestHelpers;
 using EventTixHub.Web.Controllers.Api;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using Microsoft.AspNetCore.Mvc;
 
@@ -58,3 +58,4 @@ public class EventsApiTests : IDisposable
         Assert.IsType<NotFoundResult>((await api.Get(9999)).Result);
     }
 }
+

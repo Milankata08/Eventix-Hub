@@ -1,0 +1,6 @@
+﻿# Commit 9 of T08
+# Branch: feature/qa-lead-all
+# Date: 2026-10-22T10:00:00
+# Author: Preslav <presmat2008@gmail.com>
+
+test: add TicketService cancellation tests (B7-B9)

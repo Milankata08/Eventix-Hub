@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
@@ -93,3 +93,4 @@ public class DbSeederTests : IDisposable
                     $"{a.Event.Title} overlaps {b.Event.Title}");
     }
 }
+

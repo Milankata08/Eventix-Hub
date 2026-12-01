@@ -1,0 +1,6 @@
+﻿# Commit 6 of T04c
+# Branch: feature/qa-lead-all
+# Date: 2026-10-18T09:00:00
+# Author: Preslav <presmat2008@gmail.com>
+
+test: add BookingRulesTests (39 tests, seam A)

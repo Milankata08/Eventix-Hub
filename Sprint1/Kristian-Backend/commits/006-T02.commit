@@ -1,0 +1,6 @@
+﻿# Commit 6 of T02
+# Branch: feature/backend-all
+# Date: 2026-10-07T14:30:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+feat: add User/Role entities with Identity (int keys)

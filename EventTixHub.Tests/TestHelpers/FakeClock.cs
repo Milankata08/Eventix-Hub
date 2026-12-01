@@ -8,3 +8,4 @@ public class FakeClock(DateTimeOffset now) : TimeProvider
 
     public override TimeZoneInfo LocalTimeZone => TimeZoneInfo.Utc;
 }
+

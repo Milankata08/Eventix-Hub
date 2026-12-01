@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Tests.Unit;
@@ -26,3 +26,4 @@ public class CsvExportTests
         Assert.Contains("'=SUM(A1);1;1.00", csv);
     }
 }
+

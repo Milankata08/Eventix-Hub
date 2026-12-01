@@ -1,5 +1,5 @@
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
+using EventTixHub.Web.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace EventTixHub.Web.Services;
@@ -56,7 +56,7 @@ public class VenueService(IRepository<Venue> venues, IRepository<Seat> seats, IR
             // Keep seats inside the new grid (and their category); drop the rest, add the missing ones.
             var existing = await seats.Query().Where(s => s.VenueId == venue.Id).ToListAsync();
             foreach (var seat in existing.Where(s => s.Row > venue.Rows || s.Number > venue.SeatsPerRow))
-                seats.Remove(seat);
+                await seats.RemoveAsync(seat);
             var kept = existing.Where(s => s.Row <= venue.Rows && s.Number <= venue.SeatsPerRow)
                 .Select(s => (s.Row, s.Number)).ToHashSet();
             foreach (var seat in NewSeats(current, venue.Rows, venue.SeatsPerRow)
@@ -75,7 +75,7 @@ public class VenueService(IRepository<Venue> venues, IRepository<Seat> seats, IR
             ?? throw new BookingException("Залата не е намерена.");
         if (await showtimes.Query().AnyAsync(s => s.VenueId == id))
             throw new BookingException("Зала с прожекции не може да се изтрие.");
-        venues.Remove(venue);
+        await venues.RemoveAsync(venue);
         await venues.SaveChangesAsync();
     }
 

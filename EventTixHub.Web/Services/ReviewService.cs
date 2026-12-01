@@ -1,5 +1,5 @@
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
+using EventTixHub.Web.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace EventTixHub.Web.Services;
@@ -57,7 +57,7 @@ public class ReviewService(IRepository<Review> reviews, IRepository<Ticket> tick
             ?? throw new BookingException("Оценката не е намерена.");
         if (review.UserId != userId && !isAdmin)
             throw new BookingException("Можете да изтриете само собствена оценка.");
-        reviews.Remove(review);
+        await reviews.RemoveAsync(review);
         await reviews.SaveChangesAsync();
     }
 

@@ -1,7 +1,7 @@
 using System.Security.Claims;
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using EventTixHub.Web.ViewComponents;
 using EventTixHub.Web.ViewModels;
@@ -46,3 +46,4 @@ public class HoldBadgeViewComponentTests
         orders.Verify(r => r.Query(), Times.Never);
     }
 }
+

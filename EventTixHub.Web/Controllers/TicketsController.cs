@@ -1,3 +1,4 @@
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using EventTixHub.Web.ViewModels;
 using Microsoft.AspNetCore.Authorization;
@@ -13,7 +14,7 @@ public class TicketsController(TicketService ticketService) : Controller
         var ticket = await ticketService.GetUserTicketAsync(User.GetUserId(), id);
         if (ticket is null)
             return NotFound();
-        return View(new TicketCardVM(ticket, ticket.Status == Models.TicketStatus.Paid ? Qr.DataUri(ticket.Code) : null));
+        return View(new TicketCardVM(ticket, ticket.Status == TicketStatus.Paid ? Qr.DataUri(ticket.Code) : null));
     }
 
     [HttpPost]

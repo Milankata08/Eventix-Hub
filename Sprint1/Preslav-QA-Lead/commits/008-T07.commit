@@ -1,0 +1,6 @@
+﻿# Commit 8 of T07
+# Branch: feature/qa-lead-all
+# Date: 2026-10-21T11:00:00
+# Author: Preslav <presmat2008@gmail.com>
+
+test: add OrderServiceTests + PromoCodeServiceTests (B5, B6)

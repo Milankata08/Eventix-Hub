@@ -30,3 +30,4 @@ public sealed class TempWebRoot : IDisposable
 
     public void Dispose() => Directory.Delete(Root, recursive: true);
 }
+

@@ -1,0 +1,6 @@
+﻿# Commit 8 of T02
+# Branch: feature/backend-all
+# Date: 2026-10-08T13:30:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+feat: add Order, Ticket, Review, PromoCode entities

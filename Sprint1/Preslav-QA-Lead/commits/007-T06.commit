@@ -1,0 +1,6 @@
+﻿# Commit 7 of T06
+# Branch: feature/qa-lead-all
+# Date: 2026-10-20T10:00:00
+# Author: Preslav <presmat2008@gmail.com>
+
+test: add TicketServiceTests with Moq (B1-B4)

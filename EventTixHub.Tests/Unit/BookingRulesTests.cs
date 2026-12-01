@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Tests.Unit;
@@ -143,3 +143,4 @@ public class BookingRulesTests
         Assert.Equal(expected,
             BookingRules.Overlaps(Now, durationMinutes, Now.AddMinutes(offsetMinutes), 90));
 }
+

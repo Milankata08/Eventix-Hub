@@ -1,0 +1,6 @@
+﻿# Commit 13 of T03
+# Branch: feature/backend-all
+# Date: 2026-10-12T14:00:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+feat: add PagedResult<T> and ToPagedResultAsync extension

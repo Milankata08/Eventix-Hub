@@ -1,0 +1,6 @@
+﻿# Commit 11 of T02
+# Branch: feature/backend-all
+# Date: 2026-10-10T15:00:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+fix: resolve cascade path issues (Restrict on Ticket FKs)

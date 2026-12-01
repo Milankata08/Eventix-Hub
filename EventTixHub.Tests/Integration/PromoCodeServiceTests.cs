@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Tests.Integration;
@@ -90,3 +90,4 @@ public class PromoCodeServiceTests : IDisposable
         Assert.Equal(20, Load("FRESH").DiscountPercent);
     }
 }
+

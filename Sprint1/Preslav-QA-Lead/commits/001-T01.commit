@@ -1,0 +1,6 @@
+﻿# Commit 1 of T01
+# Branch: feature/qa-lead-all
+# Date: 2026-10-05T10:00:00
+# Author: Preslav <presmat2008@gmail.com>
+
+chore: init git repo, add .gitignore (dotnet + VS)

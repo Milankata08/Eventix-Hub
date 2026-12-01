@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.ViewModels;
 
 namespace EventTixHub.Tests.Unit;
@@ -115,3 +115,4 @@ public class FormatTests
     public void Promo_keeps_the_code_out_of_auto_translate_and_encodes_it() =>
         Assert.Equal("<span translate=\"no\">A&amp;B (−5 %)</span>", Format.Promo("A&B", 5).ToString());
 }
+

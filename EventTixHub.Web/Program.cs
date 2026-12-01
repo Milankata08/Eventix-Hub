@@ -1,7 +1,7 @@
 using System.Globalization;
 using System.Text.Json.Serialization;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
+using EventTixHub.Web.Repositories;
 using EventTixHub.Web.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc.Controllers;
@@ -29,6 +29,7 @@ builder.Services.ConfigureApplicationCookie(o =>
 });
 
 builder.Services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
+// builder.Services.AddScoped(typeof(IRepository<>), typeof(InMemoryRepository<>)); // For testing only
 builder.Services.AddScoped<TicketService>();
 builder.Services.AddScoped<OrderService>();
 builder.Services.AddScoped<PromoCodeService>();

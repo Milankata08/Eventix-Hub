@@ -1,14 +1,48 @@
 using System.ComponentModel.DataAnnotations;
-using System.Reflection;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
+using EventTixHub.Web.Services;
 
 namespace EventTixHub.Web.ViewModels;
 
 public static class EnumExtensions
 {
+    private static readonly Dictionary<Enum, string> DisplayNameMap = new()
+    {
+        // EventType
+        { EventType.Movie, "Филм" },
+        { EventType.Concert, "Концерт" },
+        { EventType.Theatre, "Театър" },
+
+        // SeatCategory
+        { SeatCategory.Standard, "Стандартно" },
+        { SeatCategory.Vip, "VIP" },
+
+        // OrderStatus
+        { OrderStatus.Pending, "Чакаща" },
+        { OrderStatus.Paid, "Платена" },
+        { OrderStatus.Cancelled, "Отказана" },
+
+        // TicketStatus
+        { TicketStatus.Reserved, "Резервиран" },
+        { TicketStatus.Paid, "Платен" },
+        { TicketStatus.Cancelled, "Отказан" },
+
+        // ConcessionType
+        { ConcessionType.Regular, "Редовен" },
+        { ConcessionType.Student, "Студент" },
+        { ConcessionType.Pensioner, "Пенсионер" },
+
+        // PromoState
+        { PromoState.Inactive, "Неактивен" },
+        { PromoState.Expired, "Изтекъл" },
+        { PromoState.NotStarted, "Предстоящ" },
+        { PromoState.Exhausted, "Изчерпан" },
+        { PromoState.Usable, "Активен" }
+    };
+
     // Bulgarian [Display(Name)] of an enum member, falling back to its name.
     public static string DisplayName(this Enum value) =>
-        value.GetType().GetField(value.ToString())?.GetCustomAttribute<DisplayAttribute>()?.Name ?? value.ToString();
+        DisplayNameMap.TryGetValue(value, out var name) ? name : value.ToString();
 
     public static string TypeClass(this EventType type) => type switch
     {

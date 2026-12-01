@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Web.ViewModels;

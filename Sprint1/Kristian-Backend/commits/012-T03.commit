@@ -1,0 +1,6 @@
+﻿# Commit 12 of T03
+# Branch: feature/backend-all
+# Date: 2026-10-12T09:30:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+feat: add IRepository<T> and Repository<T>

@@ -1,0 +1,6 @@
+﻿# Commit 3 of T05
+# Branch: feature/frontend-all
+# Date: 2026-10-18T10:00:00
+# Author: Radostin <radostindimitrov_e22@schoolmath.eu>
+
+feat: refine seeded venue seat maps (rows x seats per venue)

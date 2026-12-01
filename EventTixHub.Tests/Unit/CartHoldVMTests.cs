@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using EventTixHub.Web.ViewModels;
 
@@ -36,3 +36,4 @@ public class CartHoldVMTests
     public void NoCartOrEmptyCart_IsNoHold() =>
         Assert.Equal((null, null), (CartHoldVM.From(null, 1, Now), CartHoldVM.From(Cart(), 1, Now)));
 }
+

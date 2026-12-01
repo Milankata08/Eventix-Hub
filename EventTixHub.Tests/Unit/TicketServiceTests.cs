@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using Microsoft.Extensions.Logging.Abstractions;
 using MockQueryable;
@@ -88,3 +88,4 @@ public class TicketServiceTests
         Assert.Equal((TicketStatus.Cancelled, OrderStatus.Paid), (ticket.Status, ticket.Order.Status));
     }
 }
+

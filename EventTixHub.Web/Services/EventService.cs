@@ -1,6 +1,6 @@
 using System.Linq.Expressions;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
+using EventTixHub.Web.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace EventTixHub.Web.Services;
@@ -149,7 +149,7 @@ public class EventService(
             ?? throw new BookingException("Събитието не е намерено.");
         if (await tickets.Query().AnyAsync(t => t.Showtime.EventId == id))
             throw new BookingException("Събитие с продадени или резервирани билети не може да се изтрие.");
-        events.Remove(ev);
+        await events.RemoveAsync(ev);
         await events.SaveChangesAsync();
         posters.Delete(ev.PosterUrl);
     }
@@ -218,7 +218,7 @@ public class EventService(
             ?? throw new BookingException("Прожекцията не е намерена.");
         if (await tickets.Query().AnyAsync(t => t.ShowtimeId == id))
             throw new BookingException("Прожекция с продадени или резервирани билети не може да се изтрие.");
-        showtimes.Remove(showtime);
+        await showtimes.RemoveAsync(showtime);
         await showtimes.SaveChangesAsync();
     }
 

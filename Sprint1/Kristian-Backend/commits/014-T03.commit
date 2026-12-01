@@ -1,0 +1,6 @@
+﻿# Commit 14 of T03
+# Branch: feature/backend-all
+# Date: 2026-10-13T10:00:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+feat: add TestDb (SQLite in-memory) and FakeClock helpers

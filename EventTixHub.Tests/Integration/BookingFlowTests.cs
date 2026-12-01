@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging.Abstractions;
@@ -277,3 +277,4 @@ public class BookingFlowTests : IDisposable
         Assert.Equal((10.00m, null, 0), (ticket.Price, ticket.PromoCode, ticket.PromoPercent));
     }
 }
+

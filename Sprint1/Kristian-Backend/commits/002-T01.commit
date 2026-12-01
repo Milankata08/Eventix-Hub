@@ -1,0 +1,6 @@
+﻿# Commit 2 of T01
+# Branch: feature/backend-all
+# Date: 2026-10-05T14:30:00
+# Author: Kristian <kriskomilanov0000@gmail.com>
+
+chore: add NuGet packages (EF Core, Identity, xUnit, Moq)

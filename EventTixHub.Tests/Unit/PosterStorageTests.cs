@@ -33,3 +33,4 @@ public class PosterStorageTests
     public void HasImageSignature_ChecksMagicBytes(string ext, byte[] header, bool expected) =>
         Assert.Equal(expected, PosterStorage.HasImageSignature(header, ext));
 }
+

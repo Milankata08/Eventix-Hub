@@ -1,0 +1,6 @@
+﻿# Commit 1 of T02b
+# Branch: feature/frontend-all
+# Date: 2026-10-10T11:00:00
+# Author: Radostin <radostindimitrov_e22@schoolmath.eu>
+
+feat: add validation attributes to Event/Venue/Seat/Showtime entities

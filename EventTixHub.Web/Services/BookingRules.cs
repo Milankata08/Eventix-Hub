@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using System.Linq.Expressions;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 
 namespace EventTixHub.Web.Services;
 

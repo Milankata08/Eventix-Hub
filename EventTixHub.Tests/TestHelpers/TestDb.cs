@@ -1,4 +1,4 @@
-using EventTixHub.Web.Data;
+using EventTixHub.Web.Repositories;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 
@@ -32,3 +32,4 @@ public sealed class TestDb : IDisposable
         }
     }
 }
+

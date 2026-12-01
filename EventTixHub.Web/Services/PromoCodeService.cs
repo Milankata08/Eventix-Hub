@@ -1,6 +1,6 @@
 using System.Linq.Expressions;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
+using EventTixHub.Web.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace EventTixHub.Web.Services;
@@ -69,7 +69,7 @@ public class PromoCodeService(IRepository<PromoCode> promos, TimeProvider clock)
             ?? throw new BookingException("Промо кодът не е намерен.");
         if (promo.TimesUsed > 0)
             throw new BookingException("Използван промо код не може да се изтрие. Деактивирайте го.");
-        promos.Remove(promo);
+        await promos.RemoveAsync(promo);
         await promos.SaveChangesAsync();
     }
 

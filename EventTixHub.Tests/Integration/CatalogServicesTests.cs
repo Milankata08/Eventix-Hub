@@ -1,6 +1,6 @@
 using EventTixHub.Tests.TestHelpers;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Tests.Integration;
@@ -255,3 +255,4 @@ public class CatalogServicesTests : IDisposable
         Assert.False(await service.CanReviewAsync(_userId, _movieId));
     }
 }
+

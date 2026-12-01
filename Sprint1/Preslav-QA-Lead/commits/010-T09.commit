@@ -1,0 +1,6 @@
+﻿# Commit 10 of T09
+# Branch: feature/qa-lead-all
+# Date: 2026-10-24T14:00:00
+# Author: Preslav <presmat2008@gmail.com>
+
+test: add EventServiceTests, VenueServiceTests, ReviewServiceTests (B10, B11)
